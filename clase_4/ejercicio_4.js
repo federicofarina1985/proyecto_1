@@ -24,6 +24,3 @@ const promedioHistoria = calcularPromedioHistoria(nota1, nota2);
 
 console.log(`El promedio de Historia es: ${promedioHistoria}`);
 
-
-// AQUI VOY COMENZAR CON EL EJERCICIO 2
-
